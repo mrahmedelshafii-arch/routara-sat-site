@@ -4,7 +4,9 @@ This is a separate, static public marketing website for the **Routara SAT** work
 
 ## What it contains
 
-The website presents the 12-week programme, its original teaching method, parent-facing expectations, and a privacy-safe pre-launch status. It does **not** contain student accounts, teacher keys, course downloads, parent contact data, payments, leads, automation settings, or private evidence.
+The website presents the 12-week programme, its original teaching method, parent-facing expectations, an original interactive course map, and an English/Arabic language toggle. It does **not** contain student accounts, teacher keys, course downloads, parent contact data, payments, active leads, automation settings, or private evidence.
+
+The parent/guardian interest form is deliberately a **non-submitting preview shell**. It asks only about current grade, target SAT score, intended test window, and guardian consent, but does not send, store, or share any information until the protected independent inquiry endpoint is hosted, Turnstile is configured, and the owner explicitly approves activation.
 
 ## Run locally
 
@@ -20,7 +22,7 @@ Open the local address Vite displays. There is no build step, database, secret, 
 
 1. Obtain Egypt-relevant clearance for the **Routara** / **Routara SAT** name.
 2. Register the domain under an email account controlled only by the owner.
-3. Replace the pre-launch request-status toast with an approved, consent-aware inquiry form.
+3. Configure the protected Render/Supabase/Turnstile inquiry route, then activate the already prepared consent-aware interest form only after owner approval.
 4. Publish a reviewed privacy notice and final parent offer/payment terms.
 5. Keep all private portals on separate protected addresses and do not upload this website’s public code with private credentials.
 
